@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.boxes {
+  border: 2px solid rgb(1, 153, 255);
+  display: flex;
+  justify-content: space-evenly;
+
+}
+
+.box {
+  border: 5px solid rgb(255, 1, 39);
+}
+
+.parrafo-alto{
+    border:1px solid black;
+    min-height: 50px;
+    min-width: 400px;
+    margin: 50px 10px;
+}
+
+.galeria_imagenes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.hero-title{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.hero{
+    min-height: 450px;
+    background-image: url("../images/gato.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+display: flex;
+padding: 50px;
+justify-content: center;
+align-items: end;
+text-align: center;
+}
+
+.text-hero{
+   color: white;
+
+}
+a{text-decoration: none;
+color: bisque;}
+
+.menu-lat{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+width: 15%;
+padding: 20px;
+gap: 15px;
+}
+
+.layout{
+    display: flex;
+    min-height: 100vh; /*lo que usa disponible de alto de pantalla por eso "v" de vertical*/
+}
+
+.content{
+width: 85%;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+}
