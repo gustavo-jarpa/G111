@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* en grid container organizamos todas las areas de la web, es el dibujo, diagramacion*/
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "navbar navbar" /*cuantas columnas ocupa de la primera fila la navbar = 2 columnas*/
+    "menu-lat content" /*la menu-lat ocupa 1 columna y el content ocupa 1 columna*/
+    "foot foot"; /*la foot ocupa 2 columnas*/
+  min-height: 100vh;
+  grid-template-columns: 250px auto; /*la primera columna de 250px fijo y la segunda columna se adapta al espacio restante*/
+grid-template-rows: 100px auto 100px; /*la primera fila de 80px fijo, la segunda fila se adapta al espacio restante y la tercera fila de 50px fijo*/
+}
+
+.navbar {
+  border: 1px solid rgb(255, 0, 0);
+  grid-area: navbar;
+}
+
+.menu-lat {
+  grid-area: menu-lat;
+  border: 1px solid rgb(0, 255, 0);
+}
+
+.content {
+  grid-area: content;
+  border: 1px solid rgb(0, 0, 255);
+}
+
+.foot {
+  grid-area: foot;
+  border: 1px solid rgb(255, 0, 255);
+}
